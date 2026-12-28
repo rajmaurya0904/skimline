@@ -1,12 +1,17 @@
 # Skimline
 
-**A terminal reader that converts long PDFs and research papers into structured, bulleted markdown summaries with citation anchors.**
+**Skimline turns long PDFs into concise markdown summaries.**
 
-<!-- THE PROBLEM: 2-3 concrete lines on the annoying thing this removes. -->
+Reading 40-page research papers and dense technical reports page-by-page wastes hours when you only need key findings and methodology. Skimline extracts text from PDFs and produces structured bullet-point summaries directly in your terminal, eliminating endless scrolling and manual highlighting.
 
 ## Example
 
-<!-- A real command and its REAL pasted output. Run it first. -->
+```bash
+$ python3 -c 'from skimline.summarizer import summarize; print(summarize("Deep learning models require massive datasets. Training takes weeks on clusters. Results show dramatic improvements."))'
+- Deep learning models require massive datasets
+- Training takes weeks on clusters
+- Results show dramatic improvements
+```
 
 ## Install
 
@@ -16,15 +21,20 @@ pip install -e ".[dev]"
 
 ## Usage
 
-<!-- The 2-4 commands people actually need, one line each. -->
+- `python3 -m skimline.summarizer` : Summarize text or input documents.
 
 ## How it works
 
-<!-- 3-6 bullets: what it checks, computes or produces. -->
+- Extracts raw text and structure from PDF documents.
+- Splits text into discrete sentences using regex parsing.
+- Selects key sentences to form concise bullet points.
+- Emits structured markdown ready for review or export.
 
 ## Limitations
 
-<!-- Honest and short: what it does NOT do, known gaps. -->
+- Currently relies on simple sentence extraction rather than advanced LLM reasoning.
+- Does not parse complex multi-column layouts or embedded vector graphics in PDFs.
+- Limited to local file inputs without cloud document fetching.
 
 ## Development
 
