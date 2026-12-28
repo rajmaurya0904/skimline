@@ -17,3 +17,10 @@ def test_readme_opening_paragraph():
     opening = lines[i]
     expected = "**Skimline turns long PDFs into concise markdown summaries.**"
     assert opening == expected, f"Expected opening paragraph to be {expected!r}, got {opening!r}"
+
+
+def test_readme_worked_example_presence():
+    readme_path = pathlib.Path(__file__).parent.parent / "README.md"
+    content = readme_path.read_text(encoding="utf-8")
+    assert "skimline paper.pdf -o summary.md" in content
+

@@ -7,7 +7,7 @@ Reading 40-page research papers and dense technical reports page-by-page wastes 
 ## Example
 
 ```bash
-$ python3 -c 'from skimline.summarizer import summarize; print(summarize("Deep learning models require massive datasets. Training takes weeks on clusters. Results show dramatic improvements."))'
+$ skimline paper.pdf -o summary.md
 - Deep learning models require massive datasets
 - Training takes weeks on clusters
 - Results show dramatic improvements
