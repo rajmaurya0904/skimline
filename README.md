@@ -32,8 +32,9 @@ pip install -e ".[dev]"
 
 ## Limitations
 
+- **PDF text extraction is naive.** The tool simply strips the PDF header and non‑printable bytes, working only on simple, uncompressed text‑based PDFs. Scanned or image‑based PDFs yield no useful output.
 - Currently relies on simple sentence extraction rather than advanced LLM reasoning.
-- Does not parse complex multi-column layouts or embedded vector graphics in PDFs.
+- Does not parse complex multi‑column layouts or embedded vector graphics in PDFs.
 - Limited to local file inputs without cloud document fetching.
 
 ## Development
