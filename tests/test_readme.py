@@ -31,3 +31,9 @@ def test_readme_how_it_works_heading():
     lines = [line.rstrip("\n") for line in content.splitlines()]
     assert "## How it works" in lines
 
+
+def test_readme_limitations_contains_current_constraints():
+    readme_path = pathlib.Path(__file__).parent.parent / "README.md"
+    content = readme_path.read_text(encoding="utf-8")
+    assert "current constraints" in content.lower()
+
